@@ -1,0 +1,11 @@
+project_id,project_name,client_name,sector,start_date,end_date,budget_omr,margin_pct,status,manager_name
+1,Energy Operations Dashboard,Northwind Energy,Energy,2026-01-05,,320000,24.5,ACTIVE,Salim Al-Harthy
+2,Telecom Churn Analysis,Contoso Telecom,Telecom,2025-09-01,2026-03-31,210000,28,COMPLETED,Maryam Al-Balushi
+3,Fraud Detection Analytics,Fabrikam Bank,Finance,2025-11-15,,180000,31,ACTIVE,Fatma Al-Siyabi
+4,Route Optimisation Model,Tailwind Logistics,Logistics,2026-01-12,,95000,22,ACTIVE,Khalid Al-Rawahi
+5,Sales Forecasting Platform,Litware Retail,Retail,2025-08-01,2026-02-28,42000,18.5,COMPLETED,Zainab Al-Hinai
+6,Open Data Quality Audit,Adatum Authority,Government,2025-10-01,,150000,26,ACTIVE,Omar Al-Saadi
+7,Patient Flow Dashboard,Proseware Health,Health,2025-12-01,,120000,20,ON HOLD,Huda Al-Zadjali
+8,Portfolio Risk Reporting,Woodgrove Fund,Finance,2026-01-20,,260000,33.5,ACTIVE,Aisha Al-Farsi
+9,Citizen Services Analytics,Adatum Authority,Government,2025-07-01,2026-02-15,75000,25,COMPLETED,Yousuf Al-Kindi
+10,Student Success Analytics,Wingtip Education,Education,2026-04-01,,60000,21,PLANNED,Buthaina Al-Habsi

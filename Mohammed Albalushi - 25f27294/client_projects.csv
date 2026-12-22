@@ -1,0 +1,9 @@
+PROJECT_ID,PROJECT_NAME,CLIENT,MANAGER_ID,START_DATE,END_DATE,BUDGET_OMR,STATUS
+201,Student Records Portal,Ministry of Education,101,2024-02-01,2025-06-30,185000,COMPLETED
+202,Clinic Appointment App,Ministry of Health,102,2025-03-15,2027-03-31,240000,ACTIVE
+203,Work Permit e-Service,Ministry of Labour,108,2025-01-10,2026-10-31,160000,ACTIVE
+204,Housing Grants Tracker,Ministry of Housing,101,2026-01-05,2027-06-30,120000,ACTIVE
+205,Municipal Licensing Portal,Muscat Municipality,102,2023-09-01,2024-12-31,98000,COMPLETED
+206,Archive Digitisation,Ministry of Social Development,108,2026-04-01,2027-09-30,210000,ACTIVE
+207,Citizen Feedback Chatbot,Ministry of Transport,101,2027-02-01,2027-12-31,75000,PLANNED
+208,Internal HR Dashboard,Rihal (internal),108,2025-06-01,2026-03-31,30000,ON_HOLD

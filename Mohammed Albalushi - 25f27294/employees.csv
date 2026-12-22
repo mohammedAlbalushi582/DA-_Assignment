@@ -1,0 +1,13 @@
+EMP_ID,FULL_NAME,EMAIL,PHONE,NATIONAL_ID,DEPARTMENT,JOB_TITLE,HIRE_DATE,SALARY
+101,Ahmed Al Harthy,ahmed.harthy@rihal.om,91234501,10234567,Project Management,Senior Project Manager,2019-03-10,2450
+102,Fatma Al Rawahi,fatma.rawahi@rihal.om,92234502,10345678,Project Management,Project Manager,2021-07-01,1850
+103,Salim Al Busaidi,salim.busaidi@rihal.om,93234503,10456789,Software Development,Backend Developer,2022-01-16,1300
+104,Maryam Al Lawati,maryam.lawati@rihal.om,94234504,10567890,Software Development,Frontend Developer,2022-09-04,1150
+105,Khalid Al Hinai,khalid.hinai@rihal.om,95234505,10678901,Data and AI,Data Engineer,2020-11-22,1700
+106,Huda Al Kindi,huda.kindi@rihal.om,96234506,10789012,Data and AI,Data Analyst,2023-02-12,1050
+107,Yousuf Al Saadi,yousuf.saadi@rihal.om,97234507,10890123,Quality Assurance,QA Engineer,2021-05-30,1200
+108,Shaima Al Amri,shaima.amri@rihal.om,98234508,10901234,Project Management,Project Manager,2020-04-19,1950
+109,Badar Al Farsi,badar.farsi@rihal.om,99234509,11012345,Infrastructure,DevOps Engineer,2022-06-26,1400
+110,Zainab Al Jabri,zainab.jabri@rihal.om,91234510,11123456,Software Development,Full Stack Developer,2024-01-07,950
+111,Talal Al Maskari,talal.maskari@rihal.om,92234511,11234567,Infrastructure,Database Administrator,2019-10-13,2100
+112,Noor Al Mahrouqi,noor.mahrouqi@rihal.om,93234512,11345678,Data and AI,Machine Learning Engineer,2023-08-20,1600
